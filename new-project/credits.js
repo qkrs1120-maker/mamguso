@@ -7,7 +7,7 @@ const CREDIT_CACHE_KEY   = 'maullab_credits_cache'; // UI용 캐시
 const UID_KEY            = 'maullab_uid';            // 고유 익명 ID (쿠키와 무관)
 const CREDIT_PER_TEST    = 10;
 const CREDIT_PER_SHARE   = 10;
-const API_BASE           = '/.netlify/functions';
+const API_BASE           = '/api';
 
 // ── UID 관리 ──────────────────────────────────────
 function generateUID() {
